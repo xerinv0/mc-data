@@ -1,5 +1,11 @@
 [
   {
+    "id": "26.4.1-rc-1",
+    "type": "snapshot",
+    "releaseTime": "2026-12-10T10:08:56+00:00",
+    "path": "versions/snapshot/26.4.1-rc-1"
+  },
+  {
     "id": "26.4",
     "type": "release",
     "releaseTime": "2026-12-08T09:55:40+00:00",
