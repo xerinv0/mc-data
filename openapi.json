@@ -353,7 +353,7 @@
         "required": true,
         "schema": {
           "type": "string",
-          "default": "26.4"
+          "default": "26.4.1"
         },
         "description": "Version id, for example 1.21.10"
       }
